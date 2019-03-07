@@ -27,3 +27,5 @@ Esta lista esta integrada por aplicaciones y extensiones que son muy utiles para
 11. [Generador de Información](http://www.generatedata.com/): ¿Necesitas generar muchos registros en algun documento XLM..? Este generador de data te puede ayudar de manera sencilla
 
 12. [Stripe Cards](https://stripe.com/docs/testing): Base de datos con todas las tarjetas bancarias y solicitudes para hacer testing de diferentes resultados
+
+13. [Mailinator](https://www.mailinator.com/): Página para la creación de emails para testing 
